@@ -1,6 +1,6 @@
 # Tadiwanashe Chirambamhanda
 
-**AI automation and full-stack developer, Dubai.** I build WhatsApp AI agents and mobile and web apps where the code makes the decisions and the AI only writes the words. Every project below has a written brief, acceptance criteria, automated tests and an independent review.
+**AI automation and full-stack developer, Dubai.** I build AI agents and mobile and web apps where the code makes the decisions and the AI only writes the words. Every project below has a written brief, acceptance criteria, automated tests and an independent review.
 
 > Finance undergraduate (Murdoch University Dubai) with inventory, marketing-research and sales experience. Open to junior AI engineer, agentic AI developer, AI automation and full-stack roles in the UAE. Completing the AI for Software Development and Agentic AI Solutions programmes at Saqr Academy, Dubai (ends 28 Nov 2026).
 
@@ -8,11 +8,8 @@
 
 | Project | What it is | Proof |
 |---|---|---|
-| [**Smile Book**](projects/smile-book.md) | Bilingual (English/Arabic) WhatsApp reminder agent for a Dubai dental clinic | **193 passing tests**, 14 features, 3 rounds of independent review |
 | [**Future Academy Desk**](projects/future-academy-desk.md) | WhatsApp enquiry agent that answers in English, Shona and Ndebele | **134 passing tests**, 30/30 end-to-end runs pass, about **$0.0055 per AI reply** |
-| [**Liwan Desk**](projects/liwan-desk.md) | WhatsApp front-desk agent for a Dubai dental clinic, with hand-over to staff | Live on Vercel, signed webhooks and rate limits |
-| [**Havenly**](projects/havenly.md) | Student community and housing app for Dubai (iOS, Android and a [live web build](https://havenly-app-zeta.vercel.app) with a no-signup read-only demo). Founder and sole builder | **162 commits**, about 13,900 lines of TypeScript, **122 row-level security policies** |
-| [**Tuitionless**](projects/tuitionless.md) | Scholarship matcher for students from any country | **169 scholarships**, 9 countries, built by 3 parallel lanes, live |
+| [**Havenly**](projects/havenly.md) | Pre-launch app that brings student housing and student community together in Dubai ([web app](https://havenly-app-zeta.vercel.app)). Founder | React Native, Expo, TypeScript, Supabase |
 | [**Lifecycle Cost Dashboard**](projects/lifecycle-dashboard.md) | Dashboard for a building's 30-year costs, with adjustable assumptions, a reserve fund forecast and replacement scenarios | [Live demo](https://lifecycle-dashboard-three.vercel.app) on made-up data, automated tests (code private) |
 
 Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketplace app (Expo, Supabase, 26 database migrations, live bidding) with its own waitlist site.
@@ -20,8 +17,6 @@ Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketp
 ## Mobile apps
 
 [![PaGaraji screens](projects/images/pagaraji-screens.png)](projects/pagaraji.md)
-
-[![Havenly screens](projects/images/havenly-screens.png)](projects/havenly.md)
 
 ## How I build
 
@@ -32,7 +27,7 @@ Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketp
 
 ## Code
 
-[braces-reminders](https://github.com/tadiwachirambamhanda-cyber/braces-reminders) · [future-academy-desk](https://github.com/tadiwachirambamhanda-cyber/future-academy-desk) · [liwan-desk](https://github.com/tadiwachirambamhanda-cyber/liwan-desk) · [havenly](https://github.com/tadiwachirambamhanda-cyber/havenly) · [tuitionless](https://github.com/tadiwachirambamhanda-cyber/tuitionless) · [PaGaraji](https://github.com/tadiwachirambamhanda-cyber/PaGaraji)
+[future-academy-desk](https://github.com/tadiwachirambamhanda-cyber/future-academy-desk) · [havenly](https://github.com/tadiwachirambamhanda-cyber/havenly) · [PaGaraji](https://github.com/tadiwachirambamhanda-cyber/PaGaraji)
 
 ## Skills and tools
 
