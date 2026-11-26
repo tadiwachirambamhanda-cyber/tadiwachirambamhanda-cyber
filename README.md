@@ -16,6 +16,8 @@
 
 Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketplace app (Expo, Supabase, 26 database migrations, live bidding) with its own waitlist site.
 
+Also built: [**Lifecycle Cost Dashboard**](projects/lifecycle-dashboard.md) ([live demo](https://lifecycle-dashboard-three.vercel.app)), a dashboard for a building's 30-year costs, built on made-up data. It has adjustable assumptions, a reserve fund forecast, service charge comparisons, three-way replacement scenarios and pre-written answers to common questions.
+
 ## Mobile apps
 
 [![PaGaraji screens](projects/images/pagaraji-screens.png)](projects/pagaraji.md)
