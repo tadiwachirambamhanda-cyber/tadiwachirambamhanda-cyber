@@ -13,10 +13,9 @@
 | [**Liwan Desk**](projects/liwan-desk.md) | WhatsApp front-desk agent for a Dubai dental clinic, with hand-over to staff | Live on Vercel, signed webhooks and rate limits |
 | [**Havenly**](projects/havenly.md) | Student community and housing app for Dubai (iOS, Android and a [live web build](https://havenly-app-zeta.vercel.app) with a no-signup read-only demo). Founder and sole builder | **162 commits**, about 13,900 lines of TypeScript, **122 row-level security policies** |
 | [**Tuitionless**](projects/tuitionless.md) | Scholarship matcher for students from any country | **169 scholarships**, 9 countries, built by 3 parallel lanes, live |
+| [**Lifecycle Cost Dashboard**](projects/lifecycle-dashboard.md) | Dashboard for a building's 30-year costs, with adjustable assumptions, a reserve fund forecast and replacement scenarios | [Live demo](https://lifecycle-dashboard-three.vercel.app) on made-up data, automated tests (code private) |
 
 Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketplace app (Expo, Supabase, 26 database migrations, live bidding) with its own waitlist site.
-
-Also built: [**Lifecycle Cost Dashboard**](projects/lifecycle-dashboard.md) ([live demo](https://lifecycle-dashboard-three.vercel.app)), a dashboard for a building's 30-year costs, built on made-up data. It has adjustable assumptions, a reserve fund forecast, service charge comparisons, three-way replacement scenarios and pre-written answers to common questions.
 
 ## Mobile apps
 
