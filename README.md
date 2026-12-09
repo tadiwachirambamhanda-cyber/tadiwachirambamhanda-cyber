@@ -1,10 +1,10 @@
 # Tadiwanashe Chirambamhanda
 
-**Product designer (UI/UX) and front-end developer, Dubai.** I design mobile and web apps and build them myself: a written design brief, colour and type tokens with light and dark themes, every loading, empty and error state, accessibility checks, and a handoff guide. I also build AI agents. Every project below has a written brief, acceptance criteria, automated tests and an independent review.
+**AI engineer and full-stack developer, Dubai.** I build AI agents and mobile and web apps where the code makes the decisions and the AI only writes the words. I also design what I build: written design briefs, colour and type tokens with light and dark themes, every loading, empty and error state, and accessibility checks. Every project below has a written brief, acceptance criteria, automated tests and an independent review.
 
 **Design tools:** Figma (including Figma AI and design-to-code handoff through MCP), Claude Design for screen prototypes, the ui-ux-pro-max and Impeccable design skills, with Apple Human Interface Guidelines and Dribbble for reference.
 
-> Finance undergraduate (Murdoch University Dubai) with inventory, marketing-research and sales experience. Open to product designer, UI/UX, design systems, and AI engineer roles in the UAE. Completed the AI for Software Development and Agentic AI Solutions programmes at Saqr Academy, Dubai (Nov 2026).
+> Finance undergraduate (Murdoch University Dubai) with inventory, marketing-research and sales experience. Open to AI engineer, agentic AI developer, AI automation and full-stack roles in the UAE, and to product design and UI/UX roles. Completed the AI for Software Development and Agentic AI Solutions programmes at Saqr Academy, Dubai (Nov 2026).
 
 ## Featured projects
 
