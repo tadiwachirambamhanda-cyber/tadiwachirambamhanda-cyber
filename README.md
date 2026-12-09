@@ -12,7 +12,7 @@
 | [**Havenly**](https://havenly-app-zeta.vercel.app) | Pre-launch app that brings student housing and student community together in Dubai ([write-up](projects/havenly.md)). Founder | React Native, Expo, TypeScript, Supabase |
 | [**Lifecycle Cost Dashboard**](https://lifecycle-dashboard-three.vercel.app) | Dashboard for a building's 30-year costs, with adjustable assumptions, a reserve fund forecast and replacement scenarios ([write-up](projects/lifecycle-dashboard.md)) | Live demo on made-up data, automated tests (code private) |
 
-Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketplace app (Expo, Supabase, 26 database migrations, live bidding) with its own waitlist site.
+Also built: [**PaGaraji**](https://pagaraji.vercel.app), a Zimbabwe spare-parts marketplace app (Expo, Supabase, 26 database migrations, live bidding) with its own waitlist site ([write-up](projects/pagaraji.md)).
 
 ## Mobile apps
 
