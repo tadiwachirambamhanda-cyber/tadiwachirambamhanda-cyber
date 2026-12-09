@@ -9,8 +9,8 @@
 | Project | What it is | Proof |
 |---|---|---|
 | [**Future Academy Desk**](projects/future-academy-desk.md) | WhatsApp enquiry agent that answers in English, Shona and Ndebele | **134 passing tests**, 30/30 end-to-end runs pass, about **$0.0055 per AI reply** |
-| [**Havenly**](projects/havenly.md) | Pre-launch app that brings student housing and student community together in Dubai ([web app](https://havenly-app-zeta.vercel.app)). Founder | React Native, Expo, TypeScript, Supabase |
-| [**Lifecycle Cost Dashboard**](projects/lifecycle-dashboard.md) | Dashboard for a building's 30-year costs, with adjustable assumptions, a reserve fund forecast and replacement scenarios | [Live demo](https://lifecycle-dashboard-three.vercel.app) on made-up data, automated tests (code private) |
+| [**Havenly**](https://havenly-app-zeta.vercel.app) | Pre-launch app that brings student housing and student community together in Dubai ([write-up](projects/havenly.md)). Founder | React Native, Expo, TypeScript, Supabase |
+| [**Lifecycle Cost Dashboard**](https://lifecycle-dashboard-three.vercel.app) | Dashboard for a building's 30-year costs, with adjustable assumptions, a reserve fund forecast and replacement scenarios ([write-up](projects/lifecycle-dashboard.md)) | Live demo on made-up data, automated tests (code private) |
 
 Also built: [**PaGaraji**](projects/pagaraji.md), a Zimbabwe spare-parts marketplace app (Expo, Supabase, 26 database migrations, live bidding) with its own waitlist site.
 
